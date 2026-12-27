@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/smoketest.company-flags.com.ico",
     "slug": "console",
     "status": "up",
-    "uptime": "98.56%",
+    "uptime": "98.74%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.56%",
-    "uptimeMonth": "98.56%",
-    "uptimeYear": "98.56%",
-    "time": 366,
-    "timeDay": 181,
-    "timeWeek": 366,
-    "timeMonth": 366,
-    "timeYear": 366,
+    "uptimeWeek": "98.58%",
+    "uptimeMonth": "98.74%",
+    "uptimeYear": "98.74%",
+    "time": 354,
+    "timeDay": 216,
+    "timeWeek": 387,
+    "timeMonth": 354,
+    "timeYear": 354,
     "dailyMinutesDown": {
       "2026-12-21": 143
     }
@@ -31,8 +31,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 174,
-    "timeDay": 164,
-    "timeWeek": 174,
+    "timeDay": 174,
+    "timeWeek": 186,
     "timeMonth": 174,
     "timeYear": 174,
     "dailyMinutesDown": {}
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1714,
-    "timeDay": 2454,
-    "timeWeek": 1714,
-    "timeMonth": 1714,
-    "timeYear": 1714,
+    "time": 1588,
+    "timeDay": 212,
+    "timeWeek": 1627,
+    "timeMonth": 1588,
+    "timeYear": 1588,
     "dailyMinutesDown": {}
   }
 ]
