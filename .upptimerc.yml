@@ -1,6 +1,6 @@
 # CompanyFlags status: Upptime probes each address every 5 minutes, opens an issue
 # for each outage (the page's incident history) and publishes status.company-flags.com.
-owner: the-company-os
+owner: companyflags
 repo: companyflags-status
 
 # the default workflow token can't change the repository's description, topics or homepage
