@@ -1,6 +1,6 @@
 # [📈 Live Status](https://status.company-flags.com): <!--live status--> **🟩 All systems operational**
 
-This repository contains the open-source uptime monitor and status page for [CompanyOs](https://status.company-flags.com), powered by [Upptime](https://github.com/upptime/upptime).
+This repository contains the open-source uptime monitor and status page for [CompanyFlags](https://status.company-flags.com), powered by [Upptime](https://github.com/upptime/upptime).
 
 [![Uptime CI](https://github.com/companyflags/companyflags-status/workflows/Uptime%20CI/badge.svg)](https://github.com/companyflags/companyflags-status/actions/workflows/uptime.yml)
 [![Response Time CI](https://github.com/companyflags/companyflags-status/workflows/Response%20Time%20CI/badge.svg)](https://github.com/companyflags/companyflags-status/actions/workflows/response-time.yml)

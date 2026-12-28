@@ -22,7 +22,9 @@ status-website:
   introTitle: "CompanyFlags status"
   introMessage: >-
     Measured from outside our cloud every 5 minutes. This is measured availability, not a commitment: commitments,
-    when we make them, are on the [trust page](https://company-flags.com/trust).
+    when we make them, are on the [trust page](https://company-flags.com/trust). On 21 December 2026 this page counts
+    143 minutes of downtime for the Console. That was a mistake in our check, which asked an address with no organization
+    behind it. The other two checks passed all that time. We keep the record as it was measured.
   navbar:
     - title: Status
       href: /
