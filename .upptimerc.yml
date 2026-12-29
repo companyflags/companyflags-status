@@ -13,6 +13,16 @@ sites:
     url: https://smoketest.company-flags.com/
   - name: Service readiness
     url: https://smoketest.company-flags.com/readyz
+  - name: Flag reads
+    # a real read by a relay, with the read-only key in the secret SECRET_SITE: a relay that can't answer isn't a 200
+    url: https://smoketest.company-flags.com/ofrep/v1/evaluate/flags
+    method: POST
+    headers:
+      - "Authorization: Bearer $SECRET_SITE"
+      - "Content-Type: application/json"
+      # the answer's ETag, as an app sends it that has the answer: a read that says "the same" (304) isn't counted
+      - 'If-None-Match: "uTUqHXgzgxFcUk4XE1fr1A.dKmjmmdl1ZrfmvF4rggqRA..g1s2cRhYV5AZ_WpzuoR_hg"'
+    body: '{"context":{"targetingKey":"status-page"}}'
   - name: Sign-in and sign-up
     url: https://app.company-flags.com/
 
